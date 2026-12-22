@@ -1,15 +1,23 @@
 # Chrome Dino
-This Is A Project To Make A Version/Copy Of Chrome's Iconic about:dino (or chrome://dino) offline game, The Night Time Has a Bug But This Is Made To Be Hosted On Your Computer With "python3 -m http.server 8080" or "python3 -m http.server 8080 --bind 127.0.0.1" inside your local copied directory and is made to be accessed with "localhost:8080" as a URL. i Used devfolioco/t-rex-runner-game as a base but edited some files to make this cleaner version,
 
-## Guide
-First, You Need a Local Copy, Use "git clone https://github.com/Metra-byte/Chrome-dino.git" to copy it to your directory, then follow the next steps:
+A custom clone of Chrome's `about:dino` (`chrome://dino`) game with automatic light and dark mode sensing across browsers. Built using [devfolioco/t-rex-runner-game](https://github.com/devfolioco/t-rex-runner-game) as a base, with edited files for a cleaner layout and an Auto Play toggle.
 
-### Setup
-cd to your copied local directory, then run "python3 -m http.server 8080"
+> **Known Issue:** Night time mode currently has a visual bug.
 
-### Play
-Go To Your Browser Of Choice (e.g. Firefox) And Then Open a New Tab (+) and type the following in the address bar: 
-```localhost:8080```
-then Play The Game or Click the "Auto Play" Checkbox For It To Make You Immortal And Jump And Duck For You.
+## Setup & Play
 
--- Made By Metra-byte On GitHub
+1. Clone the repository and open the folder:
+   ```bash
+   git clone https://github.com
+   cd Chrome-dino
+   ```
+2. Start a local Python server (or append `--bind 127.0.0.1`):
+   ```bash
+   python3 -m http.server 8080
+   ```
+3. Open `localhost:8080` in any browser (like Firefox), press **Space** to play, or tick **Auto Play** for automatic jumping and ducking.
+
+## Credits
+
+* Base i used by [devfolioco](https://github.com/devfolioco/t-rex-runner-game)
+* Modified and maintained by [Metra-byte](https://github.com/metra-byte)
