@@ -2,6 +2,9 @@
 
 A custom clone of Chrome's `about:dino` (`chrome://dino`) game with automatic light and dark mode sensing across browsers. Built using [devfolioco/t-rex-runner-game](https://github.com/devfolioco/t-rex-runner-game) as a base, with edited files for a cleaner layout and an Auto Play toggle.
 
+## Test It Out
+[Click Here](https://metra-byte.github.io/Chrome-dino/) To Test It Out
+
 ## Setup & Play
 
 1. Clone the repository and open the folder:
