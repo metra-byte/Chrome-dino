@@ -108,3 +108,45 @@ a {
 a:active {
   scale: 0.95;
 }
+
+/* Force full viewport coverage so no white strip appears below body */
+html,
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Default Light Mode */
+html {
+  background-color: #f7f7f7;
+}
+
+/* In-game 700pt night cycle in Light Mode */
+html:has(body.inverted) {
+  background-color: #000000;
+}
+
+/* Browser Dark Mode */
+@media (prefers-color-scheme: dark) {
+  html,
+  body {
+    background-color: #202124;
+  }
+
+  /* Invert only the game container during dark-mode "day" */
+  body:not(.inverted) .trex-game {
+    filter: invert(0.88) hue-rotate(180deg);
+  }
+
+  /* At 700pts (in-game night), flip cleanly to light canvas & viewport */
+  html:has(body.inverted),
+  body.inverted {
+    filter: none !important;
+    background-color: #f7f7f7;
+  }
+
+  body.inverted .trex-game {
+    filter: none;
+  }
+}
