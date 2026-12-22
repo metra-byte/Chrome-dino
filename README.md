@@ -6,7 +6,7 @@ A custom clone of Chrome's `about:dino` (`chrome://dino`) game with automatic li
 
 1. Clone the repository and open the folder:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Metra-byte/Chrome-dino.git
    cd Chrome-dino
    ```
 2. Start a local Python server (or append `--bind 127.0.0.1`):
